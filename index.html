@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="RedRoom random video chat prototype for adults.">
+  <title>RedRoom — Random Video Chat</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="/">RED<span>ROOM</span></a>
+      <span class="adult-pill">18+ ONLY</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">RANDOM VIDEO CHAT</p>
+      <h1>Meet someone <span>new.</span></h1>
+      <p class="sub">A simple place to have a one-to-one conversation.</p>
+    </section>
+
+    <section class="notice">
+      <strong>Adults only.</strong> This prototype uses a self-declared age confirmation,
+      which is not sufficient age verification for a public adult service.
+      Never share personal or financial information. Report unwanted behaviour.
+    </section>
+
+    <section class="stage">
+      <div class="video-card remote-card">
+        <video id="remoteVideo" autoplay playsinline></video>
+        <span class="video-label">STRANGER</span>
+        <span id="remotePlaceholder" class="placeholder">Your match will appear here</span>
+      </div>
+      <div class="video-card local-card">
+        <video id="localVideo" autoplay muted playsinline></video>
+        <span class="video-label">YOU</span>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="field-row">
+        <label>Your gender
+          <select id="gender">
+            <option value="female">Female</option>
+            <option value="male">Male</option>
+            <option value="other">Other</option>
+          </select>
+        </label>
+        <label>Match with
+          <select id="preference">
+            <option value="everyone">Everyone</option>
+            <option value="female">Women</option>
+            <option value="male">Men</option>
+          </select>
+        </label>
+      </div>
+
+      <label class="age-check">
+        <input id="adultConfirm" type="checkbox">
+        I confirm that I am 18 or older and agree to the community rules.
+      </label>
+
+      <div class="button-row">
+        <button id="startBtn" class="primary">Start chatting</button>
+        <button id="skipBtn" disabled>Next</button>
+        <button id="stopBtn" disabled>Stop</button>
+      </div>
+      <p id="status" class="status" role="status">Choose your filters and start when ready.</p>
+
+      <div class="safety-row">
+        <button id="reportBtn" class="text-button" disabled>Report & disconnect</button>
+        <button id="muteBtn" class="text-button" disabled>Mute microphone</button>
+      </div>
+    </section>
+
+    <section class="donate">
+      <div>
+        <h2>Keep it free</h2>
+        <p>Donations are optional. There are no subscriptions or paid filters.</p>
+      </div>
+      <a id="donateLink" class="donate-link" href="#" aria-label="Donation link not configured">Donate</a>
+    </section>
+
+    <footer>
+      <span>RedRoom prototype</span>
+      <span>Privacy · Community rules · Contact</span>
+    </footer>
+  </main>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
