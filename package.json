@@ -1,19 +1,20 @@
+
 {
-"name": "redroom-random-video-chat",
-"version": "0.1.0",
-"private": true,
-"description": "A safety-first random video chat website",
-"main": "server.js",
-"scripts": {
-"start": "node server.js",
-"dev": "node --watch server.js",
-"build": "echo Build complete"
-},
-"engines": {
-"node": ">=20"
-},
-"dependencies": {
-"express": "^4.21.2",
-"socket.io": "^4.8.1"
-}
+  "name": "redroom-random-video-chat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A safety-first random video chat website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "node -e \"console.log('RedRoom server ready')\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
 }
